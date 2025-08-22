@@ -1,0 +1,13 @@
+# Entorno virtual
+venv/
+
+# Archivos pycache
+__pycache__/
+*.pyc
+
+# Bases de datos locales
+*.sqlite3
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
